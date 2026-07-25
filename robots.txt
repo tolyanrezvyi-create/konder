@@ -1,0 +1,8 @@
+# robots.txt — КлиматПро Алматы
+# Разрешаем всем поисковым роботам сканировать весь сайт
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tolyanrezvyi-create.github.io/konder/sitemap.xml

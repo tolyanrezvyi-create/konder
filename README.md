@@ -1,5 +1,6 @@
-<<<<<<< HEAD
 # konder
-=======
-# konder
->>>>>>> fe6d7398700c9a1c226b8d227fbedfad984d736a
+
+Сайт-визитка компании по установке и обслуживанию кондиционеров в Алматы.
+
+**Технологии:** HTML / CSS / JS (без фреймворков)  
+**Сайт:** https://tolyanrezvyi-create.github.io/konder/
